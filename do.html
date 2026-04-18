@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Website</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #fff8f0;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #8b0000;
+  color: white;
+}
+
+nav h2 {
+  margin: 0;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 50px;
+  background: rgba(0,0,0,0.5);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Menu */
+.menu {
+  padding: 50px;
+  text-align: center;
+}
+
+.items {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 200px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #8b0000;
+}
+
+/* Button */
+button {
+  background: #8b0000;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background: #8b0000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2>My Restaurant</h2>
+  <div>Home | Menu | Contact</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div>
+    <h1>أشهى الأكلات عندنا 🍔🍕</h1>
+    <p>طعم لا يُقاوم وتجربة مميزة</p>
+    <button onclick="orderNow()">اطلب الآن</button>
+  </div>
+</section>
+
+<!-- Menu -->
+<section class="menu">
+  <h2>المنيو</h2>
+
+  <div class="items">
+
+    <div class="card">
+      <h3>برجر</h3>
+      <p>لحم طازج وخبز طري</p>
+      <button onclick="add('Burger')">إضافة</button>
+    </div>
+
+    <div class="card">
+      <h3>بيتزا</h3>
+      <p>جبنة موزاريلا وصلصة مميزة</p>
+      <button onclick="add('Pizza')">إضافة</button>
+    </div>
+
+    <div class="card">
+      <h3>دجاج مشوي</h3>
+      <p>طعم شهي وصحي</p>
+      <button onclick="add('Chicken')">إضافة</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 My Restaurant - All Rights Reserved</p>
+</footer>
+
+<script>
+function add(item) {
+  alert(item + " تمت إضافته للطلب 🍽️");
+}
+
+function orderNow() {
+  alert("تم فتح صفحة الطلب 🛒");
+}
+</script>
+
+</body>
+</html>
